@@ -32,7 +32,7 @@ while True:
 
     elif choice == 3:
         def factorial(n):
-            if n == 0 or n == 1:
+            if  n <= 1:
                 return 1
             else:
                 return n * factorial(n - 1)
@@ -73,4 +73,5 @@ while True:
         break
     
     else:
+
         print("Invalid choice. Please try again.")
